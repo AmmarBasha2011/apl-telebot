@@ -1,0 +1,20 @@
+{
+  "name": "telebot",
+  "package": "telebot",
+  "version": "1.0.0",
+  "title": "مكتبة telebot — مكتبة telebot_router للغة APL للغة APL",
+  "description": "مكتبة telebot_router للغة APL. كلمات عربية للغة APL تلف حزمة telebot_router.",
+  "entry": "telebot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "telebot"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "telebot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-telebot"
+}
