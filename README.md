@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة telebot للغة APL
 
 مكتبة telebot_router للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `telebot_router`.
